@@ -42,3 +42,7 @@ type (
 如果生成 Markdown 文档, 很难为分组中的 Ident 生成 "### Ident".
 
 如果进行 HTML 渲染, 需要对分组中的 Ident 进行锚链 ID 设置.
+
+## 翻译
+
+如果手工修改 godocu 生成的文档, 要注意编辑器很可能配置了 "goimports", 使得文档的 import 段被改写.
