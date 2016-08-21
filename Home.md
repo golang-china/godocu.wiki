@@ -46,3 +46,4 @@ type (
 ## 翻译
 
 如果手工修改 godocu 生成的文档, 要注意编辑器很可能配置了 "goimports", 使得文档的 import 段被改写.
+再次使用 merge 指令可保证 import 段和源码一致.
