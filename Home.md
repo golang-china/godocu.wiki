@@ -21,6 +21,11 @@ type (
 )
 ```
 
+线上代码
+
+[archive/tar const 2015](https://github.com/golang/go/blob/dd5e14a7511465d20c6e95bf54c9b8f999abbbf6/src/archive/tar/common.go) VS  [archive/tar const 2016](https://github.com/golang/go/blob/30bfafc319288e8cfe54111664e3f2f259998a0a/src/archive/tar/common.go)
+
+
 # 文档风格
 
 文档不关心常量 "_", 但必须提取此声明生成的 ".go" 文档才符合语法.
